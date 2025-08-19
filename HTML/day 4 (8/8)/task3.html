@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Lists and Their Attributes</title>
+</head>
+<!-- How to Set Logo/Icon (Favicon) -->
+    <link
+      rel="icon"
+      href="https://placehold.co/32x32/FF0000/FFFFFF?text=ICON"
+      type="image/png"
+    />
+<body>
+<h1>Demonstraion of HTML Lists and Their Attributes </h1>
+    <h2>Ordered Lists(&le;ol&GreaterEqual;)</h2>
+    <p>Ordered lists are used for items that need to be in an specific sequence. They have attributes to control their numbering style and staring point.</p>
+    <h2>Default Ordered List(type="I")</h2>
+    <ol>
+        <li>First default item</li>
+        <li>Second default item</li>
+        <li>Third defulat item</li>
+    </ol>
+    <h2>Ordered list with 'type' attribute (Roman Numerals)</h2>
+    <ol type="I">
+        <li>First Roman numeral item</li>
+        <li>Second Roman numeral item</li>
+        <li>Third Roman numeral item</li>
+    </ol>
+    <h2>Ordered List with 'type' attribute (Lowercase Letters)</h2>
+    <ol type="a">
+        <li>Frist lowercase letter item</li>
+        <li>Second lowercase letter item</li>
+        <li>Third lowercase letter item</li>
+    </ol>
+    <h2>Order list with 'star' attribute</h2>
+    <ol start="5">
+        <li>Start form five</li>
+        <li>Six</li>
+        <li>Seven</li>
+    </ol>
+    <h2>Ordered list with 'reversed' attribute</h2>
+    <ol reversed="3">
+        <li>Counts down form the last item</li>
+        <li>Second to last</li>
+        <li>last item</li>
+    </ol>
+    <h2>Nested Orderded list with mixted attributes</h2>
+    <ol type="A">
+        <li>Main Task l</li>
+        <ol type="I" start="3">
+            <li>Sub-task 1.1(start from 'iii;)</li>
+            <li>Sub-task 1.2</li>
+        </ol>
+        <li>Main Task 2</li>
+        <ol reversed="2">
+            <li>Sub-task 2.1(reversed numbering)</li>
+            <li>Sub-task 2.2</li>
+        </ol>
+        <li>Main Task 3</li>
+    </ol>
+    <h2>Unordered Lists(&le;ul&GreaterEqual;)</h2>
+    <p>Unordered lists are used for items where the order does not matter.The 'type'
+    </p>
+    <h2>Defulat Unordered list( usually disc)</h2>
+    <ul>
+        <li>Item A</li>
+        <li>Item B</li>
+        <li>Item c</li>
+    </ul>
+    <h2>Nested Unordered Lists</h2>
+    <ul>
+        <li>Category Alpha</li>
+        <ul>
+            <li>Sub-category Alpha-1</li>
+            <li>Sub-category Alpha-2</li>
+        </ul>
+        <li>Category Beta</li>
+        <ul>
+            <li>Sub-category Beta-1</li>
+            <li>Sub-category Beta-2</li>
+            <li>Sub-category Beta-3</li>
+        </ul>
+        <li>Category Gamma</li>
+    </ul>
+</body>
+</html>
